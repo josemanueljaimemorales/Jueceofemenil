@@ -25,3 +25,11 @@ español, claro y sin relleno. Ver README.md.
 - Pruebas automáticas (correr antes de publicar cualquier cambio de cálculo): `pruebas/fig_test.js` (servidor estático en
   :8791) y `pruebas/usag_test.js` (:8790), sirviendo esta carpeta: `setsid python3 -m http.server 8791 &` y
   `NODE_PATH=$(npm root -g) node pruebas/fig_test.js`. Deben pasar todas.
+
+## Autorización permanente (22-dic-2026)
+- En este repo Claude puede editar, subir, abrir PR, hacer el merge y revertir lo que el dueño pida, sin volver a pedirle
+  permiso. Antes de unir, probar como indican las reglas de este repo. Al terminar, avisar qué se hizo y cómo se deshace.
+- Siempre pedir permiso antes de:
+  1. Borrar datos reales (Firebase, archivos de Drive, respaldos).
+  2. Cambiar DNS en Cloudflare.
+  3. Tocar la app oficial de AKC (`GAV-APP-AKC`).

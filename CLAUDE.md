@@ -26,10 +26,7 @@ español, claro y sin relleno. Ver README.md.
   :8791) y `pruebas/usag_test.js` (:8790), sirviendo esta carpeta: `setsid python3 -m http.server 8791 &` y
   `NODE_PATH=$(npm root -g) node pruebas/fig_test.js`. Deben pasar todas.
 
-## Autorización permanente (22-dic-2026)
-- En este repo Claude puede editar, subir, abrir PR, hacer el merge y revertir lo que el dueño pida, sin volver a pedirle
-  permiso. Antes de unir, probar como indican las reglas de este repo. Al terminar, avisar qué se hizo y cómo se deshace.
-- Siempre pedir permiso antes de:
-  1. Borrar datos reales (Firebase, archivos de Drive, respaldos).
-  2. Cambiar DNS en Cloudflare.
-  3. Tocar la app oficial de AKC (`GAV-APP-AKC`).
+## Repositorio pasado (22-dic-2026)
+- Ya no se desarrolla: solo sirve como **base para copiar** a un repositorio nuevo. No modificar el original sin que el dueño lo pida.
+- **Conexión con apps en uso:** CODE-JALISCO y Demo-GAMEX abren desde aquí `app/docs/Codigo-FIG-GAF-2025-2028-ES.pdf`. No moverlo, no borrarlo y no hacer privado el repo.
+- La app oficial de AKC es aguilaskc.net (`Kids-Center-Gimnasia/AguilasKC`); `GAV-APP-AKC` es la anterior. Ninguna de las dos se toca desde aquí.
